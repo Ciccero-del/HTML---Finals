@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Renderer.h.obj",
+            "outputs": [
+                "C:\\Users\\Saba\\source\\repos\\SkrtRoll\\SkrtRoll\\x64\\Debug\\vc145.pdb",
+                "x64\\Debug\\",
+                "C:\\Users\\Saba\\source\\repos\\SkrtRoll\\SkrtRoll\\x64\\Debug\\Renderer.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "Renderer.h",
+                    "source-path": "c:\\users\\saba\\source\\repos\\skrtroll\\skrtroll\\renderer.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SkrtRoll/SkrtRoll.vcxproj" Id="c08edaa9-1b92-4156-88b8-46939b6b0241" />
+</Solution>

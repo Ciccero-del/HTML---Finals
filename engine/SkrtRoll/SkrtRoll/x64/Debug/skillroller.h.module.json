@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\SkillRoller.h.obj",
+            "outputs": [
+                "C:\\Users\\Saba\\source\\repos\\SkrtRoll\\SkrtRoll\\x64\\Debug\\vc145.pdb",
+                "x64\\Debug\\",
+                "C:\\Users\\Saba\\source\\repos\\SkrtRoll\\SkrtRoll\\x64\\Debug\\SkillRoller.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "SkillRoller.h",
+                    "source-path": "c:\\users\\saba\\source\\repos\\skrtroll\\skrtroll\\skillroller.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

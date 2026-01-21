@@ -1,0 +1,56 @@
+საფინალო პროექტის თემა  არის თავისუფალი, შეგიძლიათ ააწყოთ გვერდი ნებისმიერ თემაზე(ონლაინ მაღაზია, რესტორანის გვერდი, სასტუმროს გვერდი, თამაშების გვერდი, ნებისმიერი კომპანიის შესახებ გვერდი და ა.შ); უნდა იყოს ერთი კონკრეტული თემა შესაბამისი ინფორმაციით.
+
+გვერდების რაოდენობა: შეგიძლიათ ააწყოთ პროექტი, რომელიც შედგება რამდენიმე შიდა გვერდისგან ან ააწყოთ landing page-ის ვარიანტი, როდესაც არის მხოლოდ ერთი გვერდი. თუ გაქვთ რამდენიმე შიდა გვერდი, ამ შემთხვევაში მინიმუმ 3-4 html გვერდია საჭირო, ხოლო თუ გაქვთ landing page- მინიმუმ 5-6 სექცია (header & footer ითვლება);
+
+საფინალო პროექტის პრეზენტაცია არის აუცილებელი! მოსვლა და წარდგენა! pp-ში აწყობას არ ვთხოვ, უბრალოდ რომ წარადგინოთ თქვენი პროექტი, რა სად გამოიყენეთ, რესფონსივი და ა.შ; პრეზენტაციის გარეშე პროექტი განულდება. დაზიპული ფოლდერი არ უნბდა ატვირთოთ, აუცილებლად GitHub-ის ლინკი უნდა ჩააგდოთ ერთი დღით ადრე
+
+აქ შეგიძლიათ იპოვოთ მზა ფიგმას დიზაინები:
+https://www.figma.com/community/design-inspirations 
+https://www.freefigmatemplates.com/ 
+
+
+თქვენი ვებ-გვერდის აუცილებელი კრიტერიუმები:
+
+გამოყენებულია სწორი მნიშვნელობის მქონე html5 tag - ები (https://www.tutorialrepublic.com/html-reference/html5-tags.php)
+გამოყენებულია ჰოვერ ეფექტები(transitions, hover effects) -  2 ქულა
+
+ გათვალისწინებულია ეკრანის ზომები (responsive) - 320px-მდე;  (https://www.websiteplanet.com/webtools/responsive-checker/ ) (1024px;768px;480px;320px) - 5 ქულა
+
+ატვირთულია გითჰაბზე + (ვიზუალის ლინკიც) -> Settings -> Pages - 2 ქულა
+
+გამოყენებული ფონტები(ნებისმიერი) - 2 ქულა
+
+გამოყენებულია ფორმა(სარეგისტრაციო ან საკონტაქტო ან ავტორიზაციის) + javascript-იდან ფორმის ვალიდაცია - აუცილებლად ყველა ველი უნდა იყოს შევსებული; show/ hide password;  regex. (ან vanilla js ან რომელიმე framework) - 5 ქულა
+ბურგერის ფუნქციონალი - 5 ქულა
+
+სერვერიდან ინფორმაცია - (get methods) - ან  axios ან xml ან fetch ან async/await - 5 ქულა
+
+დამატებითი ჯს-ის ლოგიკა(multiselect, to do list, dropdown menu navigation, header bg change on scroll, scroll to top, section animation და ა.შ) - რომელიმე ერთი - 4 ქულა
+
+localstorage ან sessionstorage ან cookies( notification - accept ღილაკის დაჭერის შემდეგ რომ გაქრეს cookies notification ) - 5 ქულა
+
+პრეზენტაცია - 5 ქულა
+
+
+
+
+დამატებითი მასალა:
+api-ს მზა ლინკები:  (იპოვეთ მაქსიმალურად ლოგიკური ინფორმაცია თქვენს თემასთან კავშირში რომ იყოს)
+https://mixedanalytics.com/blog/list-actually-free-open-no-auth-needed-apis/
+https://openweathermap.org/current
+https://jsonplaceholder.typicode.com/
+https://reqres.in/
+https://github.com/r-spacex/spacex-api
+https://developer.marvel.com/
+https://openweathermap.org/api
+https://randomuser.me/
+http://makeup-api.herokuapp.com/
+
+ბიბლიოთეკების ლინკები:
+https://animate.style/ 
+https://splidejs.com/ 
+https://github.com/axios/axios 
+https://scrollrevealjs.org/ 
+
+Jquery არ გამოიყენოთ!!!!
+Boostrap-ის გამოყენება js-კუთხით არ მიიღება!!

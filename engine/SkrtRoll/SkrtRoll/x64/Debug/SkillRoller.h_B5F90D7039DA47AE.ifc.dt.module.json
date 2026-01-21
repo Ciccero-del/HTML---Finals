@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\SkillRoller.obj",
+            "outputs": [
+                "x64\\Debug\\SkillRoller.h_B5F90D7039DA47AE.ifc.dt.module.json",
+                "x64\\Debug\\SkillRoller.h_B5F90D7039DA47AE.ifc.dt.d.json",
+                "x64\\Debug\\SkillRoller.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\Saba\\source\\repos\\SkrtRoll\\SkrtRoll\\SkillRoller.h",
+                    "source-path": "c:\\users\\saba\\source\\repos\\skrtroll\\skrtroll\\skillroller.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

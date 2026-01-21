@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Renderer.obj",
+            "outputs": [
+                "x64\\Debug\\Renderer.h_48483FA8417095A.ifc.dt.module.json",
+                "x64\\Debug\\Renderer.h_48483FA8417095A.ifc.dt.d.json",
+                "x64\\Debug\\Renderer.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\Saba\\source\\repos\\SkrtRoll\\SkrtRoll\\Renderer.h",
+                    "source-path": "c:\\users\\saba\\source\\repos\\skrtroll\\skrtroll\\renderer.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
